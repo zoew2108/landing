@@ -1,0 +1,12 @@
+.btn-blue {
+    background-color: rgb(214, 144, 144);
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: #333;
+    font-weight: bold;
+    display: inline-block;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    width: 140px;
+    text-align: center;
+}
